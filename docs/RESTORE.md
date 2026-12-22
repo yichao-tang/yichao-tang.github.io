@@ -1,5 +1,17 @@
 # Website restore points
 
+## Before standardizing award wording on December 22, 2026
+
+- Commit: `a5d393780e6750219f955b9b81a295ff49f7c3ce`
+- Backup branch: `backup/pre-award-wording-2026-12-22`
+- Local source ZIP: `homepage-before-award-wording-2026-12-22.zip` outside the checkout.
+
+The three current Guangdong paper recognitions use the consistent editorial
+English translation "Outstanding Paper Award". Their published distinctions
+remain Category B (2026) and 2nd Prize (2023/2024). The separate ChinaMFS Best
+Paper Award retains its name. Original archived profile content is preserved.
+Restore these changed files from the saved commit and deploy normally to undo.
+
 ## Before adding the 2026 award and MIMS2601 project
 
 - Commit: `750921d5f2c32fb0e01cbf9f94b14480f981f627`
