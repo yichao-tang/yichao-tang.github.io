@@ -251,24 +251,24 @@ def main():
     abouts = [pages["about", index] for index in (0, 1)]
     project_ids = [re.search(r"Grant No\.\s+([A-Za-z0-9]+)", line).group(1)
                    for line in source_lines("projects.md")]
-    require(project_ids == ["62502093", "2024075"],
-            "The current project source must contain only the two PI projects.")
+    require(project_ids == ["MIMS2601", "62502093", "2024075"],
+            "The current project source must contain the three approved PI projects.")
     award_urls = [re.findall(r"\[[^\]]+\]\(([^)]+)\)", line)
                   for line in source_lines("awards.md")]
     education = source_lines("others.md")
-    require(len(award_urls) == 4 and len(education) == 3, "Original award or education count changed.")
+    require(len(award_urls) == 5 and len(education) == 3, "Approved award or education count changed.")
     for index, page in enumerate(abouts):
         projects = page.sections["-projects"]
-        require(len(projects) == 2 and
+        require(len(projects) == 3 and
                 all([code for code in project_ids if code in item["text"]] == [expected_id]
                     for item, expected_id in zip(projects, project_ids)),
-                f"{routes['about'][index]}: the two PI projects are missing or out of order.")
+                f"{routes['about'][index]}: the three PI projects are missing or out of order.")
         pi_label = ("Principal Investigator", "主持")[index]
         require(all(pi_label in item["text"] for item in projects),
                 f"{routes['about'][index]}: a current project is not marked as PI.")
         awards = page.sections["-awards"]
-        require(len(awards) == 4 and [item["links"] for item in awards] == award_urls,
-                f"{routes['about'][index]}: one of four awards or its evidence link is missing.")
+        require(len(awards) == 5 and [item["links"] for item in awards] == award_urls,
+                f"{routes['about'][index]}: one of five awards or its evidence link is missing.")
         degrees = page.sections["-education"]
         require(len(degrees) == 3, f"{routes['about'][index]}: one of three degrees is missing.")
         degree_terms = ("Ph.D", "Master", "Bachelor") if index == 0 else ("博士", "硕士", "学士")
@@ -295,7 +295,7 @@ def main():
           "17+17 publications in the three original topics, sorted within topics; no sorting explanation; "
           "15 original citations preserved; "
           "5 selected papers in approved order; JIF percentile labels retained; 2 separate contact paragraphs; "
-          "2 PI projects, 4 awards and 3 degrees per About; unchanged English archive content.")
+          "3 PI projects, 5 awards and 3 degrees per About; unchanged English archive content.")
 
 
 if __name__ == "__main__":

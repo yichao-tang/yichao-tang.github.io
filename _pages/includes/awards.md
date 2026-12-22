@@ -1,4 +1,5 @@
 # 🏆 Awards
+- **Outstanding Paper Achievement (Category B)** of [2026](https://mp.weixin.qq.com/s/1J9uO24mlNbswmD0BShe3Q) Guangdong Computer Academy, 2026
 - **Best Paper Award (2nd Prize)** of [2024](https://mp.weixin.qq.com/s/_kUPYg-LzNjEI7waOg2iMw) Guangdong Computer Academy, 2024
 - **Best Paper Award (2nd Prize)** of [2023](https://mp.weixin.qq.com/s/VNa_IIF-Lo9on_zxSO-UwQ) Guangdong Computer Academy, 2023
 - **Best Paper Award** at the [4th](https://conf.csig.org.cn/10361.html) CSIG Chinese Conference on Media Forensics and Security, ChinaMFS, 2023

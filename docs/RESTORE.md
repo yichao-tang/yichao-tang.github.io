@@ -1,5 +1,16 @@
 # Website restore points
 
+## Before adding the 2026 award and MIMS2601 project
+
+- Commit: `750921d5f2c32fb0e01cbf9f94b14480f981f627`
+- Backup branch: `backup/pre-award-mims2601`
+- Local source archive: `homepage-before-award-mims2601.zip` outside the checkout.
+
+The bilingual About pages now contain five awards and three PI projects.
+Restore this update's changed files from the saved commit and deploy normally
+to undo. The original profile archive remains unchanged. No contract files or
+private contact or identity details are published.
+
 ## Before moving the laboratory label into the introduction on November 6, 2026
 
 - Commit: `ff76b5ab106363a50087d71005b1bcb8ba2be60c`
